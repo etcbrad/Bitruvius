@@ -2162,6 +2162,25 @@ document.title='Bytruvyus · Motion Kit 75 · Story-Neutral Production';
 #proc-kit #walk-kit label{flex:1 1 110px}
 #proc-kit .proc-group #choreo-wave{max-height:28px}
 @media(max-width:720px){#proc-kit{max-height:calc(100dvh - 96px)}#proc-kit .proc-group label{flex-basis:calc(50% - 5px)}#proc-kit .proc-group select{min-width:0}#proc-kit .proc-group button{flex:1 1 92px}}
+/* Portrait cleanup: keep rail labels readable and the stage caption inside its column. */
+@media(max-width:650px){
+ body.mk59 #ground-canvas{grid-template-columns:52px minmax(0,1fr) 52px}
+ body.mk59 .mk59-rail{padding:3px;gap:5px}
+ body.mk59 .mk59-rail button{font-size:10px;line-height:1.15;overflow-wrap:normal;word-break:normal;text-align:center;padding:4px 2px}
+ body.mk59 #ground-canvas .g-caption{display:none}
+ #mk58-sub{gap:5px;padding:6px}
+ #mk58-sub button{min-width:72px;flex:1 1 72px;line-height:1.2}
+ #proc-kit{padding-inline:8px}
+ #proc-kit>details{padding:2px 0}
+ #proc-kit .proc-group{padding:0 0 5px}
+ #proc-kit .proc-group>summary{font-weight:650}
+ #proc-kit .proc-group label{flex-basis:calc(50% - 5px);min-width:0}
+ #proc-kit .proc-group label span{min-width:0}
+ #proc-kit .proc-group button{flex:1 1 104px}
+ #proc-idle .proc-idle-row{gap:6px}
+ #proc-idle label{flex:1 1 calc(50% - 6px);min-width:0}
+ #proc-idle .proc-idle-row button{flex:1 1 30%}
+}
 </style>
 <script>
 (()=>{'use strict';
